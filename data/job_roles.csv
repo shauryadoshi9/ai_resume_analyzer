@@ -1,0 +1,11 @@
+job_role,required_skills
+Data Analyst,"python,sql,excel,pandas,power bi,data visualization,statistics,numpy"
+Machine Learning Engineer,"python,machine learning,scikit-learn,fastapi,docker,numpy,pandas,tensorflow,git"
+AI Engineer,"python,deep learning,llm,rag,apis,pytorch,transformers,docker,fastapi"
+NLP Engineer,"python,nlp,transformers,hugging face,spacy,pytorch,text classification,tokenization"
+Computer Vision Engineer,"python,opencv,cnn,yolo,pytorch,tensorflow,image processing,deep learning"
+Python Developer,"python,django,flask,rest api,sql,git,oop,unit testing"
+Data Scientist,"python,machine learning,statistics,pandas,numpy,scikit-learn,sql,data visualization,r"
+Backend Developer,"python,django,flask,fastapi,sql,rest api,docker,git,microservices"
+Data Engineer,"python,sql,spark,airflow,etl,aws,docker,pandas,data warehousing"
+Cloud Engineer,"aws,azure,gcp,docker,kubernetes,terraform,linux,ci/cd,python"

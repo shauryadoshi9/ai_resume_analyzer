@@ -1,0 +1,61 @@
+skill,category
+python,Programming
+java,Programming
+c++,Programming
+c#,Programming
+javascript,Programming
+sql,Databases
+mysql,Databases
+postgresql,Databases
+mongodb,Databases
+sqlite,Databases
+pandas,Data Handling
+numpy,Data Handling
+excel,Data Handling
+power bi,Data Visualization
+tableau,Data Visualization
+data visualization,Data Visualization
+matplotlib,Data Visualization
+plotly,Data Visualization
+statistics,Machine Learning
+machine learning,Machine Learning
+deep learning,Machine Learning
+scikit-learn,Machine Learning
+tensorflow,Machine Learning
+pytorch,Machine Learning
+keras,Machine Learning
+nlp,Machine Learning
+transformers,Machine Learning
+hugging face,Machine Learning
+spacy,Machine Learning
+llm,Machine Learning
+rag,Machine Learning
+cnn,Computer Vision
+yolo,Computer Vision
+opencv,Computer Vision
+image processing,Computer Vision
+text classification,Machine Learning
+tokenization,Machine Learning
+fastapi,Web/Backend
+flask,Web/Backend
+django,Web/Backend
+rest api,Web/Backend
+apis,Web/Backend
+microservices,Web/Backend
+oop,Software Engineering
+unit testing,Software Engineering
+git,Tools
+docker,Cloud/DevOps
+kubernetes,Cloud/DevOps
+aws,Cloud/DevOps
+azure,Cloud/DevOps
+gcp,Cloud/DevOps
+terraform,Cloud/DevOps
+linux,Cloud/DevOps
+ci/cd,Cloud/DevOps
+spark,Data Engineering
+airflow,Data Engineering
+etl,Data Engineering
+data warehousing,Data Engineering
+r,Programming
+.net,Programming
